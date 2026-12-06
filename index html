@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="NEXORA DIGITAL crea páginas web y aplicaciones para negocios que quieren crecer.">
+<title>NEXORA DIGITAL | Soluciones digitales</title>
+<style>
+:root {
+  --bg:#101010;
+  --panel:#191919;
+  --gold:#d4af37;
+  --gold2:#f1d77b;
+  --white:#f8f7f3;
+  --muted:#aaa69b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;line-height:1.6
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:min(1120px,90%);margin:auto}
+header{
+  position:sticky;top:0;z-index:10;
+  background:#101010ed;border-bottom:1px solid #ffffff14;
+  backdrop-filter:blur(12px)
+}
+.nav{
+  min-height:76px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px
+}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-mark{
+  width:43px;height:43px;border:1px solid var(--gold);
+  display:grid;place-items:center;color:var(--gold);
+  font-size:25px;font-weight:bold;border-radius:10px
+}
+.brand-name{font-size:19px;font-weight:bold;letter-spacing:2px}
+.brand-name span{display:block;color:var(--gold);font-size:10px;letter-spacing:4px}
+.nav-links{display:flex;align-items:center;gap:25px;color:#d2d0ca;font-size:14px}
+.nav-links a:hover{color:var(--gold)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:13px 20px;border-radius:7px;font-weight:bold;
+  background:var(--gold);color:#141414;border:1px solid var(--gold);
+  cursor:pointer;transition:.2s
+}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--gold)}
+.hero{
+  padding:105px 0 90px;text-align:center;
+  background:radial-gradient(ellipse at 50% 0%,#6b521c40,transparent 60%)
+}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:bold}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.08;max-width:850px;margin:22px auto}
+h1 span{color:var(--gold)}
+.hero p{max-width:650px;margin:0 auto 30px;color:var(--muted);font-size:18px}
+.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.trust{padding:20px 0;border-top:1px solid #ffffff15;border-bottom:1px solid #ffffff15}
+.trust-inner{display:flex;justify-content:center;gap:45px;flex-wrap:wrap;color:#c3bda9;font-size:12px;letter-spacing:1px}
+section{padding:85px 0}
+.section-head{text-align:center;max-width:680px;margin:0 auto 42px}
+h2{font-size:clamp(30px,4vw,43px);line-height:1.2;margin:12px 0}
+.section-head p,.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{
+  padding:27px;background:var(--panel);border:1px solid #ffffff17;
+  border-radius:13px;transition:.2s
+}
+.card:hover{border-color:#d4af3777;transform:translateY(-4px)}
+.card-icon{font-size:30px;color:var(--gold)}
+.card h3{font-size:21px;margin:16px 0 8px}
+.card p{color:var(--muted);font-size:14px}
+.card ul{padding-left:18px;color:#d4d0c5;font-size:14px}
+.card li{margin:8px 0}
+.products{background:#151515}
+.product-card{overflow:hidden;padding:0}
+.product-top{padding:26px;background:linear-gradient(135deg,#332914,#171717)}
+.product-top small{color:var(--gold);letter-spacing:2px}
+.product-body{padding:24px}
+.product-body h3{margin-top:0}
+.product-body .btn{width:100%;margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.step{border-left:2px solid var(--gold);padding:5px 20px}
+.step b{color:var(--gold);font-size:13px;letter-spacing:2px}
+.step h3{margin:10px 0}
+.contact{
+  background:linear-gradient(120deg,#332914,#171717);
+  border:1px solid #d4af3744;border-radius:16px;padding:45px;
+  display:flex;align-items:center;justify-content:space-between;gap:25px
+}
+.contact p{color:#d3cbbb;max-width:570px}
+.faq{max-width:780px;margin:auto}
+details{padding:20px 0;border-bottom:1px solid #ffffff20}
+summary{cursor:pointer;font-weight:bold}
+details p{color:var(--muted)}
+footer{padding:35px 0;border-top:1px solid #ffffff17;color:var(--muted);font-size:13px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){
+  .nav-links{display:none}
+  .cards,.steps{grid-template-columns:1fr}
+  .hero{padding:75px 0}
+  section{padding:65px 0}
+  .contact{padding:28px;display:block}
+  .contact .btn{margin-top:12px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#inicio">
+      <div class="brand-mark">N</div>
+      <div class="brand-name">NEXORA<span>DIGITAL</span></div>
+    </a>
+    <nav class="nav-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#productos">Productos</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn" href="#contacto">Cotizar proyecto</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="container">
+    <div class="eyebrow">TECNOLOGÍA · DISEÑO · INNOVACIÓN</div>
+    <h1>Tu negocio merece un futuro <span>digital.</span></h1>
+    <p>
+      Creamos páginas web y aplicaciones que convierten tus ideas
+      en soluciones digitales para hacer crecer tu negocio.
+    </p>
+    <div class="hero-actions">
+      <a class="btn" href="#contacto">Quiero mi página web</a>
+      <a class="btn btn-outline" href="#servicios">Conocer servicios</a>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="container trust-inner">
+    <span>DISEÑO PROFESIONAL</span>
+    <span>ADAPTABLE A MÓVILES</span>
+    <span>SOLUCIONES A TU MEDIDA</span>
+  </div>
+</div>
+
+<section id="servicios">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">LO QUE HACEMOS</div>
+      <h2>Soluciones digitales para crecer</h2>
+      <p>Herramientas digitales diseñadas para ayudarte a presentar,
+      organizar y hacer crecer tu negocio.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-icon">✦</div>
+        <h3>Páginas web</h3>
+        <p>Presencia profesional en internet para mostrar tus productos
+        y servicios y facilitar el contacto con tus clientes.</p>
+        <ul>
+          <li>Diseño adaptable</li>
+          <li>Información de tu negocio</li>
+          <li>Botón de contacto</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="card-icon">▣</div>
+        <h3>Aplicaciones web</h3>
+        <p>Herramientas para simplificar procesos y organizar las
+        actividades de tu empresa.</p>
+        <ul>
+          <li>Agendas y reservaciones</li>
+          <li>Paneles de administración</li>
+          <li>Herramientas personalizadas</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="card-icon">⌘</div>
+        <h3>Soluciones digitales</h3>
+        <p>Ideas tecnológicas adaptadas a las necesidades de cada
+        negocio.</p>
+        <ul>
+          <li>Menús digitales</li>
+          <li>Catálogos en línea</li>
+          <li>Automatización básica</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="products" id="productos">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">PRODUCTOS DIGITALES</div>
+      <h2>Soluciones listas para tu negocio</h2>
+      <p>Conoce algunos de los productos que estamos desarrollando.</p>
+    </div>
+    <div class="cards">
+      <article class="card product-card">
+        <div class="product-top">
+          <small>PRODUCTO 001</small>
+          <h3>Web para restaurantes</h3>
+          <p>Una vitrina digital para tu menú y datos de contacto.</p>
+        </div>
+        <div class="product-body">
+          <p class="muted">Menú digital, fotografías, ubicación y pedidos por WhatsApp.</p>
+          <a class="btn" href="#contacto">Solicitar información</a>
+        </div>
+      </article>
+      <article class="card product-card">
+        <div class="product-top">
+          <small>PRODUCTO 002</small>
+          <h3>Agenda digital</h3>
+          <p>Organiza las citas de tus clientes en un solo lugar.</p>
+        </div>
+        <div class="product-body">
+          <p class="muted">Concepto en desarrollo. Consulta disponibilidad.</p>
+          <a class="btn" href="#contacto">Solicitar información</a>
+        </div>
+      </article>
+      <article class="card product-card">
+        <div class="product-top">
+          <small>PRODUCTO 003</small>
+          <h3>Catálogo en línea</h3>
+          <p>Presenta tus productos de forma sencilla y profesional.</p>
+        </div>
+        <div class="product-body">
+          <p class="muted">Concepto en desarrollo. Consulta disponibilidad.</p>
+          <a class="btn" href="#contacto">Solicitar información</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="proceso">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">UN PROCESO SENCILLO</div>
+      <h2>De la idea a internet</h2>
+      <p>Te acompañamos en cada etapa de tu proyecto.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <b>01 · ESCUCHAMOS</b>
+        <h3>Conocemos tu idea</h3>
+        <p class="muted">Nos cuentas qué necesitas y qué quieres conseguir.</p>
+      </div>
+      <div class="step">
+        <b>02 · CREAMOS</b>
+        <h3>Diseñamos tu solución</h3>
+        <p class="muted">Preparamos una propuesta adaptada a tu proyecto.</p>
+      </div>
+      <div class="step">
+        <b>03 · ENTREGAMOS</b>
+        <h3>Publicamos tu proyecto</h3>
+        <p class="muted">Revisamos contigo el resultado y coordinamos su publicación.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container faq">
+    <div class="section-head">
+      <div class="eyebrow">PREGUNTAS FRECUENTES</div>
+      <h2>Resolvemos tus dudas</h2>
+    </div>
+    <details>
+      <summary>¿Trabajan con negocios pequeños?</summary>
+      <p>Sí. Podemos evaluar proyectos para negocios de distintos tamaños.</p>
+    </details>
+    <details>
+      <summary>¿Puedo solicitar una página personalizada?</summary>
+      <p>Sí. Revisamos tus necesidades y preparamos una propuesta.</p>
+    </details>
+    <details>
+      <summary>¿Puedo ver una demostración antes de contratar?</summary>
+      <p>Podemos compartir ejemplos demostrativos de nuestros productos.</p>
+    </details>
+    <details>
+      <summary>¿Cuánto tarda un proyecto?</summary>
+      <p>Depende de las funciones, materiales y alcance acordados.</p>
+    </details>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="container">
+    <div class="contact">
+      <div>
+        <div class="eyebrow">EMPECEMOS ALGO NUEVO</div>
+        <h2>Tu próxima idea comienza aquí.</h2>
+        <p>Cuéntanos qué necesitas. Podemos ayudarte a convertir
+        tu proyecto en una solución digital.</p>
+      </div>
+      <a class="btn" id="whatsapp" href="#" target="_blank" rel="noopener">
+        Contactar por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div><strong style="color:#d4af37">NEXORA DIGITAL</strong><br>
+    Tecnología para nuevas ideas.</div>
+    <div>© <span id="year"></span> NEXORA DIGITAL. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<script>
+// AGREGA AQUÍ EL WHATSAPP COMERCIAL REAL.
+// Formato: código de país + número, sin signos ni espacios.
+const whatsappNumber = "";
+
+const message = encodeURIComponent(
+  "Hola, vi la página de NEXORA DIGITAL y quiero información sobre sus servicios."
+);
+
+const contact = document.getElementById("whatsapp");
+
+if (whatsappNumber) {
+  contact.href = `https://wa.me/${whatsappNumber}?text=${message}`;
+} else {
+  contact.href = "mailto:contacto@tudominio.com?subject=Consulta%20NEXORA";
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
